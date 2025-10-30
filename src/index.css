@@ -1,0 +1,32 @@
+/* index.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f9ff;
+  color: #0a0a0a;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  color: #012a6c;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

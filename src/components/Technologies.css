@@ -1,0 +1,31 @@
+.technologies-section {
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #f4f8ff, #ffffff);
+  text-align: center;
+}
+
+.tech-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.tech-card {
+  background: white;
+  border: 1px solid #dce8ff;
+  color: #0052d4;
+  font-weight: 500;
+  border-radius: 10px;
+  padding: 10px 20px;
+  box-shadow: 0 4px 8px rgba(0, 82, 212, 0.1);
+  transition: all 0.3s ease;
+}
+
+.tech-card:hover {
+  background: #0052d4;
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 18px rgba(0, 82, 212, 0.25);
+}

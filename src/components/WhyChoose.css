@@ -1,0 +1,27 @@
+.whychoose-section {
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #e8f0ff, #f7fbff);
+  text-align: center;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.why-card {
+  background: #ffffff;
+  border-left: 4px solid #0052d4;
+  border-radius: 10px;
+  padding: 18px;
+  color: #012a6c;
+  box-shadow: 0 4px 10px rgba(0, 82, 212, 0.1);
+  transition: all 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 82, 212, 0.15);
+}

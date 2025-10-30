@@ -1,0 +1,37 @@
+.process-section {
+  padding: 80px 10%;
+  background: white;
+  text-align: center;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.process-card {
+  background: #f8fbff;
+  border-radius: 16px;
+  padding: 30px;
+  position: relative;
+  box-shadow: 0 6px 12px rgba(0, 82, 212, 0.1);
+  transition: all 0.3s ease;
+}
+
+.process-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 82, 212, 0.2);
+}
+
+.step-num {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #0052d4;
+}
+
+.process-card h3 {
+  color: #012a6c;
+  margin: 10px 0;
+}

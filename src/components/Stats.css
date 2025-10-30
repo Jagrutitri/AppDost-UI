@@ -1,0 +1,35 @@
+.stats-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  background: white;
+  padding: 60px 10%;
+}
+
+.stat-card {
+  text-align: center;
+  width: 180px;
+  background: #f5f9ff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 82, 212, 0.1);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 82, 212, 0.15);
+}
+
+.stat-card h2 {
+  font-size: 2rem;
+}
+
+.stat-card h3 {
+  color: #0052d4;
+  font-weight: 700;
+  font-size: 1.6rem;
+  margin: 10px 0;
+}

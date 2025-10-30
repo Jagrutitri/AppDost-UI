@@ -1,0 +1,99 @@
+.opensource {
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #f6f9ff, #ffffff);
+  text-align: center;
+}
+
+.opensource-intro {
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.opensource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.opensource-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 16px rgba(0, 82, 212, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.opensource-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 82, 212, 0.2);
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.opensource-card h3 {
+  color: #0052d4;
+  font-size: 1.2rem;
+}
+
+.opensource-card h4 {
+  color: #333;
+  font-size: 0.95rem;
+  margin: 4px 0;
+}
+
+.opensource-card p {
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.stack {
+  display: block;
+  font-size: 0.85rem;
+  color: #0043b5;
+  margin-bottom: 14px;
+}
+
+.opensource-card button {
+  background: linear-gradient(90deg, #0052d4, #007bff);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.opensource-card button:hover {
+  background: linear-gradient(90deg, #007bff, #00b4ff);
+  transform: translateY(-3px);
+}
+
+.cta {
+  margin-top: 60px;
+}
+
+.cta h3 {
+  color: #002b6f;
+  margin-bottom: 20px;
+}
+
+.cta button {
+  background: linear-gradient(90deg, #0052d4, #007bff);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.cta button:hover {
+  background: linear-gradient(90deg, #007bff, #00b4ff);
+  transform: translateY(-4px);
+}
